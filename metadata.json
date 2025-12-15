@@ -1,0 +1,5 @@
+{
+  "name": "Hanoi's Tower",
+  "description": "A modern, interactive Tower of Hanoi visualization with AI-powered assistance and hints using Google Gemini.",
+  "requestFramePermissions": []
+}
